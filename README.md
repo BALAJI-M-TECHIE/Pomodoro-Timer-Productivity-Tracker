@@ -33,6 +33,10 @@ Pomodoro-Timer-Productivity-Tracker/
 └── README.md
 ```
 
+<img width="471" height="280" alt="image" src="https://github.com/user-attachments/assets/c4a29581-a6fe-4690-8a4c-5e532e2e63a5" />
+<img width="415" height="222" alt="image" src="https://github.com/user-attachments/assets/dc9b1199-424a-4359-b7f1-ad62ef21451a" />
+
+
 ## 🎯 Learning Outcomes
 
 - Understanding JavaScript event listeners.
