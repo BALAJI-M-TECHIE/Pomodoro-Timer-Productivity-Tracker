@@ -1,4 +1,4 @@
-# 🍅 Pomodoro Timer – Productivity Tracker
+#  Pomodoro Timer – Productivity Tracker
 
 A simple and interactive Pomodoro Timer built using **HTML, CSS, and JavaScript** to help users manage their time and improve productivity through focused work sessions.
 
